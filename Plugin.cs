@@ -241,6 +241,9 @@ namespace NecromancerPerks
             s.infobox_title.gameObject.SetActive(true);
             s.infobox_title.text = "Invisibility";
             s.infobox_img.sprite = Necro.Icon();
+            s.infobox_desc.resizeTextForBestFit = true;
+            s.infobox_desc.resizeTextMaxSize = s.infobox_desc.fontSize;
+            s.infobox_desc.resizeTextMinSize = 6;
             s.infobox_desc.text =
                 "<color=#4da6ff>Uses 70% of energy</color>\n" +
                 "<color=#ffe53d>Turn invisible for 5 seconds</color>";
